@@ -71,6 +71,10 @@ body{
     font-family: var(--fonte-secundaria)
 }
 
+.apresentacao__conteudo__texto li{
+    margin-bottom: 1.5rem;
+}
+
 .apresentacao__links{
     display: flex;
     flex-direction: column;
@@ -127,6 +131,12 @@ body{
 
     .cabecalho__menu {
         justify-content: center;
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+
+    .cabecalho__menu__link {
+        font-size: 1.2rem;
     }
 
     .apresentacao {
